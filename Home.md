@@ -1,1 +1,1 @@
-Welcome to the platform wiki!
+Welcome to the Sedimark platform wiki! It contains documentation to install and get started the Sedimark marketplace and toolbox.
