@@ -1,10 +1,8 @@
-# Installation
-
 The [platform repository](https://github.com/Sedimark/platform) is the entry point for prospective Sedimark participants to deploy all the necessary components to join the Sedimark ecosystem. If offers two ways to do so:
 - a *marketplace only installation*: it is enough to become a Sedimark member and start providing offerings or consuming assets from other participants. It is a lightweight way to take a peek at the Sedimark ecosystem.
 - a *full installation*: it contains both the marketplace and all the added value tools from the Sedimark toolbox. Ideal for users willing to leverage the power of Sedimark's data processing and AI modelling tools to boost their offerings.
 
-## Prerequisites
+# Prerequisites
 
 Sedimark simplifies the deployment of its components by using Docker compose. The [official Docker documentation](https://docs.docker.com/compose/install/) gathers all information to install the Docker suite on the main platforms (Windows, Linux, MacOS).
 
@@ -15,7 +13,7 @@ To enable interactions between its participants, Sedimark requires a few of the 
 
 Consequently, participants need a domain name and to set a reverse-proxy such as Traefik or Nginx to expose such services.
 
-## Marketplace only
+# Marketplace only
 
 All files to configure and install the marketplace can be found in the `mvm` directory in the root of the [platform repository](https://github.com/Sedimark/platform). So to get started:
 ```bash
@@ -35,4 +33,4 @@ docker compose --env-file .env up -d
 ```
 After a bit of time (typically less than 2/3 min), the marketplace should be available at http://localhost:3001 
 
-## Marketplace and toolbox
+# Marketplace and toolbox
