@@ -1,5 +1,3 @@
-Welcome to the Sedimark platform wiki! It contains documentation to install and get started the Sedimark marketplace and toolbox.
-
 # Installation
 
 The [platform repository](https://github.com/Sedimark/platform) is the entry point for prospective Sedimark participants to deploy all the necessary components to join the Sedimark ecosystem. If offers two ways to do so:
@@ -38,9 +36,3 @@ docker compose --env-file .env up -d
 After a bit of time (typically less than 2/3 min), the marketplace should be available at http://localhost:3001 
 
 ## Marketplace and toolbox
-
-# Getting started
-
-## Marketplace
-
-## Toolbox
